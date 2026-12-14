@@ -40,7 +40,7 @@ export default function Game() {
   const obstaclesRef = useRef<Obstacle[]>([]);
   const difficultyRef = useRef<DifficultyParams>({ obstacleFrequency: 0.2, platformSpacing: 0.5 });
   const keysRef = useRef<{ [key: string]: boolean }>({});
-  const gameLoopRef = useRef<number>();
+  const gameLoopRef = useRef<number | undefined>(undefined);
   const gameTimeRef = useRef(0);
   const obstaclesAvoidedRef = useRef(0);
   const heightRef = useRef(0);
